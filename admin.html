@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#11110f"><title>لوحة تحكم ESAM PERFUME</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2efe8;--panel:#fffdf8;--ink:#191915;--muted:#77736b;--gold:#b99a62;--line:#e6e0d5;--red:#a33;--green:#28734c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Cairo,Arial;color:var(--ink)}button,input,textarea,select{font:inherit}button{cursor:pointer}.hidden,[hidden]{display:none!important}
+.login{min-height:100vh;display:grid;place-items:center;padding:20px;background:radial-gradient(circle at 50% 0,#39352b,#11110f 65%)}.loginbox{width:min(430px,100%);background:#fffdf8;padding:32px;border-radius:16px;text-align:center;box-shadow:0 20px 70px #0005}.logo{font-size:23px;letter-spacing:3px;direction:ltr;font-family:Georgia}.sub{color:var(--muted);font-size:12px;margin:5px 0 25px}.field{text-align:right;margin:13px 0}.field label{display:block;font-size:12px;font-weight:700;margin-bottom:6px}.field input,.field textarea,.field select{width:100%;border:1px solid #d9d2c6;background:#fff;padding:11px 12px;border-radius:8px;outline:none}.field textarea{min-height:85px;resize:vertical}.btn{border:0;border-radius:8px;padding:11px 17px;background:#171713;color:#fff;font-weight:700}.btn.gold{background:var(--gold);color:#171713}.btn.light{background:#eee8dc;color:#24221d}.btn.red{background:#8d3737}.btn:disabled{opacity:.5;cursor:wait}.login .btn{width:100%;margin-top:8px}.msg{font-size:12px;color:var(--red);min-height:20px;margin-top:12px}
+.top{height:68px;background:#141411;color:white;display:flex;align-items:center;justify-content:space-between;padding:0 24px;position:sticky;top:0;z-index:5;border-bottom:1px solid #5c4b2f}.top strong{font-family:Georgia;letter-spacing:2px;direction:ltr}.top small{color:#c4a36b}.layout{display:grid;grid-template-columns:230px 1fr;min-height:calc(100vh - 68px)}aside{background:#1b1b17;color:#ddd;padding:18px 12px}.navbtn{width:100%;text-align:right;border:0;background:transparent;color:#ccc;padding:12px;border-radius:8px;margin:3px 0;font-size:13px}.navbtn.active,.navbtn:hover{background:#353127;color:#e3c58d}.navbtn span{margin-left:9px}.main{padding:26px;max-width:1400px;width:100%;margin:auto}.heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}.heading h1{font-size:22px;margin:0}.muted{color:var(--muted);font-size:12px}.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:20px;margin-bottom:16px}.card h3{margin:0 0 16px;font-size:15px}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}.stat b{font-size:25px;display:block}.stat span{font-size:12px;color:var(--muted)}.actions{display:flex;gap:8px;flex-wrap:wrap}.preview{width:100%;max-height:180px;object-fit:cover;border-radius:9px;background:#eee;margin-top:8px}.upload{border:1px dashed #b8aa91;padding:12px;border-radius:8px;font-size:12px;background:#faf8f2}.productrow{display:grid;grid-template-columns:65px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.productrow img{width:65px;height:65px;object-fit:cover;border-radius:8px;background:#e9e1d2}.productrow b{display:block;font-size:13px}.productrow small{color:var(--muted)}.pill{background:#eee8dc;border-radius:30px;padding:4px 9px;font-size:10px}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:14px}.tab{border:1px solid var(--line);background:#fff;padding:8px 13px;border-radius:7px;font-size:12px}.tab.active{background:#1a1a16;color:white}.note{background:#f5eddb;border-right:3px solid var(--gold);padding:12px;font-size:12px;line-height:1.8;color:#66563a;border-radius:6px}.danger{color:#9b3d3d}.savebar{position:sticky;bottom:0;background:#f2efe8ee;padding:12px 0;display:flex;justify-content:flex-start;gap:10px;backdrop-filter:blur(8px)}
+@media(max-width:800px){.layout{grid-template-columns:1fr}aside{display:flex;overflow:auto;padding:8px;position:sticky;top:68px;z-index:4}.navbtn{white-space:nowrap;width:auto;margin:0;padding:9px 12px}.main{padding:15px}.grid3{grid-template-columns:1fr 1fr}.stats{gap:8px}.stat{padding:12px}.stat b{font-size:20px}}
+@media(max-width:520px){.grid2,.grid3{grid-template-columns:1fr}.heading{align-items:flex-start;flex-direction:column}.card{padding:15px}.top{padding:0 14px}.productrow{grid-template-columns:52px 1fr}.productrow img{width:52px;height:52px}.productrow .actions{grid-column:1/-1}}
+
+/* تفاعلات واضحة وسلسة مع الحفاظ على لوحة الألوان الأصلية */
+button,.btn,.navbtn,.tab{transition:background-color .18s ease,color .18s ease,transform .18s ease,opacity .18s ease}
+button:active,.btn:active{transform:scale(.985)}
+.btn.is-loading{opacity:.82;pointer-events:none}
+.btn.is-loading:before{content:"";display:inline-block;width:13px;height:13px;border:2px solid currentColor;border-left-color:transparent;border-radius:50%;vertical-align:-2px;margin-left:8px;animation:esamspin .7s linear infinite}
+@keyframes esamspin{to{transform:rotate(360deg)}}
+#globalToast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,18px);opacity:0;pointer-events:none;background:#171713;color:#f4f0e8;border:1px solid #b99a62;padding:11px 18px;border-radius:8px;font-size:12px;z-index:99;transition:.22s;box-shadow:0 8px 30px #0002}
+#globalToast.show{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+.upload-label{display:inline-flex;align-items:center;justify-content:center;padding:12px 16px;border:1px dashed var(--gold);color:var(--gold);cursor:pointer;border-radius:8px;margin:6px 0}.upload-label:hover{background:#b99a6218}
+</style>
+</head>
+<body>
+<section class="login" id="login">
+ <div class="loginbox"><div class="logo">ESAM PERFUME</div><div class="sub">LUXURY STORE MANAGEMENT</div>
+  <p>تسجيل دخول المسؤول</p>
+  <div class="field"><label>البريد الإلكتروني</label><input id="email" type="email" autocomplete="username" placeholder="admin@example.com"></div>
+  <div class="field"><label>كلمة المرور</label><input id="password" type="password" autocomplete="current-password" placeholder="••••••••"></div>
+  <button class="btn" id="emailLogin">دخول</button>
+  <button class="btn light" id="googleLogin">الدخول باستخدام Google</button>
+  <div class="msg" id="loginMsg"></div>
+  <p class="muted">الدخول متاح لحساب المسؤول المصرّح به فقط.</p>
+ </div>
+</section>
+<div id="globalToast" role="status" aria-live="polite"></div>
+<div id="dashboard" hidden>
+ <header class="top"><strong>ESAM PERFUME <small> / ADMIN</small></strong><div class="actions"><a class="btn light" href="index.html" target="_blank">معاينة المتجر ↗</a><button class="btn" id="logout">خروج</button></div></header>
+ <div class="layout">
+  <aside>
+   <button class="navbtn active" data-page="home">▦ <span>نظرة عامة</span></button>
+   <button class="navbtn" data-page="design">✎ <span>تصميم الموقع</span></button>
+   <button class="navbtn" data-page="products">◇ <span>المنتجات والعطور</span></button>
+   <button class="navbtn" data-page="settings">⚙ <span>الإعدادات</span></button>
+  </aside>
+  <main class="main">
+   <section id="page-home">
+    <div class="heading"><div><h1>مرحباً بك في لوحة التحكم</h1><div class="muted">تحكم في واجهة ESAM PERFUME من مكان واحد.</div></div><button class="btn gold" onclick="showPage('design')">تعديل شكل الموقع</button></div>
+    <div class="stats"><div class="stat"><b id="statProducts">—</b><span>عدد المنتجات</span></div><div class="stat"><b id="statActive">—</b><span>منتجات ظاهرة</span></div><div class="stat"><b id="statContent">—</b><span>حالة إعدادات التصميم</span></div></div>
+    <div class="card"><h3>ابدأ من هنا</h3><p class="muted">يمكنك تغيير النصوص والصور والألوان، وإضافة العطور وتعديل أسعارها وصورها أو إخفائها من المتجر.</p><div class="actions"><button class="btn" onclick="showPage('design')">تعديل النصوص والصور</button><button class="btn light" onclick="showPage('products')">إدارة العطور</button></div></div>
+    <div class="note">تنبيه: هذه اللوحة تحفظ تعديلات التصميم في Firestore داخل <b>siteContent/luxury</b> والمنتجات داخل مجموعة <b>products</b>. لن تُحفظ التعديلات إذا كانت قواعد Firestore تمنع حساب المسؤول من الكتابة.</div>
+   </section>
+   <section id="page-design" hidden>
+    <div class="heading"><div><h1>تصميم ومحتوى الموقع</h1><div class="muted">غيّر النص أو الصورة ثم اضغط حفظ التغييرات.</div></div><button class="btn gold" id="saveDesign">حفظ التغييرات</button></div>
+    <div class="tabs"><button class="tab active" data-design-tab="hero">الواجهة الرئيسية</button><button class="tab" data-design-tab="collections">المجموعات</button><button class="tab" data-design-tab="story">قصتنا</button><button class="tab" data-design-tab="footer">التواصل والتذييل</button><button class="tab" data-design-tab="colors">الألوان</button></div>
+    <div id="design-hero" class="design-tab">
+     <div class="card"><h3>الشريط العلوي والشعار</h3><div class="field"><label>نص الشريط العلوي</label><input data-content="topline"></div><div class="field"><label>صورة الشعار — اختر من جهازك</label><input class="upload" type="file" accept="image/*" data-upload="logo"><img class="preview" id="prev-logo" hidden></div></div>
+     <div class="card"><h3>واجهة الترحيب Hero</h3><div class="grid2"><div class="field"><label>العنوان الإنجليزي (يسمح بتنسيق HTML بسيط)</label><input data-content="heroTitle"></div><div class="field"><label>العنوان الصغير</label><input data-content="heroEyebrow"></div></div><div class="field"><label>الوصف</label><textarea data-content="heroText"></textarea></div><div class="field"><label>نص الزر</label><input data-content="heroButton"></div><div class="field"><label>صورة الواجهة</label><input class="upload" type="file" accept="image/*" data-upload="heroImage"><img class="preview" id="prev-heroImage" hidden></div></div>
+    </div>
+    <div id="design-collections" class="design-tab" hidden>
+     <div class="card"><h3>عنوان قسم المجموعات</h3><div class="grid2"><div class="field"><label>العنوان الصغير</label><input data-content="collectionsEyebrow"></div><div class="field"><label>العنوان الرئيسي</label><input data-content="collectionsTitle"></div></div><div class="field"><label>الوصف</label><input data-content="collectionsText"></div></div>
+     <div class="grid3">
+      <div class="card"><h3>المجموعة الأولى</h3><div class="field"><label>العنوان</label><input data-content="cat1Title"></div><div class="field"><label>النص الصغير</label><input data-content="cat1Kicker"></div><div class="field"><label>الوصف</label><input data-content="cat1Text"></div><div class="field"><label>الصورة</label><input type="file" class="upload" accept="image/*" data-upload="cat1Image"><img id="prev-cat1Image" class="preview" hidden></div></div>
+      <div class="card"><h3>المجموعة الثانية</h3><div class="field"><label>العنوان</label><input data-content="cat2Title"></div><div class="field"><label>النص الصغير</label><input data-content="cat2Kicker"></div><div class="field"><label>الوصف</label><input data-content="cat2Text"></div><div class="field"><label>الصورة</label><input type="file" class="upload" accept="image/*" data-upload="cat2Image"><img id="prev-cat2Image" class="preview" hidden></div></div>
+      <div class="card"><h3>المجموعة الثالثة</h3><div class="field"><label>العنوان</label><input data-content="cat3Title"></div><div class="field"><label>النص الصغير</label><input data-content="cat3Kicker"></div><div class="field"><label>الوصف</label><input data-content="cat3Text"></div><div class="field"><label>الصورة</label><input type="file" class="upload" accept="image/*" data-upload="cat3Image"><img id="prev-cat3Image" class="preview" hidden></div></div>
+     </div>
+    </div>
+    <div id="design-story" class="design-tab" hidden><div class="card"><h3>قسم قصتنا</h3><div class="grid2"><div class="field"><label>العنوان الصغير</label><input data-content="storyEyebrow"></div><div class="field"><label>العنوان الرئيسي</label><input data-content="storyTitle"></div></div><div class="field"><label>النص</label><textarea data-content="storyText"></textarea></div><div class="field"><label>نص الزر</label><input data-content="storyButton"></div><div class="field"><label>صورة القسم</label><input type="file" class="upload" accept="image/*" data-upload="storyImage"><img id="prev-storyImage" class="preview" hidden></div></div></div>
+    <div id="design-footer" class="design-tab" hidden><div class="card"><h3>التواصل والتذييل</h3><div class="grid2"><div class="field"><label>عنوان قسم التواصل</label><input data-content="contactTitle"></div><div class="field"><label>وصف قسم التواصل</label><input data-content="contactText"></div><div class="field"><label>اسم البراند في التذييل</label><input data-content="footerBrand"></div><div class="field"><label>رقم واتساب مع مفتاح الدولة</label><input data-content="whatsapp" placeholder="2499XXXXXXXX" dir="ltr"></div></div><div class="field"><label>نص التذييل</label><textarea data-content="footerText"></textarea></div></div></div>
+    <div id="design-colors" class="design-tab" hidden><div class="card"><h3>ألوان الهوية</h3><div class="grid3"><div class="field"><label>الذهبي</label><input type="color" data-content="gold" value="#b99a62"></div><div class="field"><label>لون الخلفية</label><input type="color" data-content="paper" value="#f4f0e8"></div><div class="field"><label>اللون الأساسي</label><input type="color" data-content="ink" value="#11110f"></div></div><p class="muted">اختَر الألوان من منتقي الألوان.</p></div></div>
+    <div class="savebar"><button class="btn gold" id="saveDesignBottom">حفظ كل التغييرات</button><span class="muted" id="designStatus"></span></div>
+   </section>
+   <section id="page-products" hidden>
+    <div class="heading"><div><h1>إدارة العطور والمنتجات</h1><div class="muted">إضافة وتعديل السعر والصورة والتصنيف والظهور.</div></div><button class="btn gold" id="newProduct">+ إضافة عطر</button></div>
+    <div class="card"><div class="field"><label>بحث عن عطر</label><input id="productSearch" placeholder="اكتب اسم العطر..."></div><div id="productList"></div></div>
+    <div class="card" id="productEditor" hidden><h3 id="productFormTitle">إضافة عطر جديد</h3><input type="hidden" id="pId"><div class="grid2">
+     <div class="field"><label>اسم العطر</label><input id="pName" required></div><div class="field"><label>السعر</label><input id="pPrice" type="number" min="0"></div>
+     <div class="field"><label>التصنيف</label><select id="pCategory"><option>رجالي</option><option>نسائي</option><option>يونيسكس</option></select></div><div class="field"><label>الترتيب</label><input id="pSort" type="number" value="0"></div>
+    </div><div class="field"><label>وصف العطر</label><textarea id="pDescription"></textarea></div><div class="field"><label>صورة العطر</label><input type="hidden" id="pImage"><label class="upload-label" for="pFile">＋ اختر صورة من جهازك</label><input type="file" id="pFile" class="upload" accept="image/*"><img id="pPreview" class="preview" hidden></div>
+    <div class="actions"><label><input type="checkbox" id="pActive" checked> ظاهر في المتجر</label><label><input type="checkbox" id="pStock" checked> متوفر</label></div><div class="savebar"><button class="btn gold" id="saveProduct">حفظ العطر</button><button class="btn light" id="cancelProduct">إلغاء</button></div><div class="msg" id="productMsg"></div></div>
+   </section>
+   <section id="page-settings" hidden>
+    <div class="heading"><div><h1>إعدادات المتجر</h1><div class="muted">العملة ورقم التواصل وإعدادات أساسية.</div></div></div>
+    <div class="card"><h3>بيانات المتجر</h3><div class="grid2"><div class="field"><label>العملة</label><input id="currency" value="ج.س"></div><div class="field"><label>رقم واتساب الدولي</label><input id="settingsWhatsapp" dir="ltr" placeholder="2499XXXXXXXX"></div></div><button class="btn gold" id="saveSettings">حفظ الإعدادات</button><div class="msg" id="settingsMsg"></div></div>
+    <div class="note">إدارة حسابات المسؤولين وقواعد الأمان تتم من Firebase Authentication وFirestore Rules. لا تضف صلاحية كتابة عامة للزوار.</div>
+   </section>
+  </main>
+ </div>
+</div>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script><script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script><script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+<script>
+const CONFIG={apiKey:"AIzaSyDH1gBJqP23xsYCsp4BBdQ_gpmtveuMuns",authDomain:"esam-perfume-new.firebaseapp.com",projectId:"esam-perfume-new",storageBucket:"esam-perfume-new.firebasestorage.app",messagingSenderId:"1085815018533",appId:"1:1085815018533:web:09b300c2c1208107065bcc"};
+// حافظنا على نفس البريد المصرّح به في لوحة الإدارة السابقة.
+const ADMIN_EMAILS=["esam20486@gmail.com"];
+const DEFAULT_CONTENT={topline:"تجربة فاخرة تبدأ من أول نفحة ✦ ESAM PERFUME",heroEyebrow:"SCENT IS YOUR SIGNATURE",heroTitle:"Beyond the <span>ordinary.</span>",heroText:"لأن حضورك يستحق أن يُترك في الذاكرة. اكتشف تشكيلة ESAM PERFUME المختارة بعناية لترافق لحظاتك الاستثنائية.",heroButton:"اكتشف العطور ↙",collectionsEyebrow:"EXPLORE THE COLLECTION",collectionsTitle:"Find your signature",collectionsText:"مجموعة صُممت لتعبّر عن شخصيتك",cat1Kicker:"01 / COLLECTION",cat1Title:"For Him",cat1Text:"اكتشف العطور الرجالية ↙",cat1Image:"",cat2Kicker:"02 / COLLECTION",cat2Title:"For Her",cat2Text:"اكتشف العطور النسائية ↙",cat2Image:"",cat3Kicker:"03 / COLLECTION",cat3Title:"Unisex",cat3Text:"عطور للجميع ↙",cat3Image:"",shopEyebrow:"THE FRAGRANCE EDIT",shopTitle:"Our fragrances",shopText:"اختَر عطرك القادم من تشكيلتنا",storyEyebrow:"OUR PHILOSOPHY",storyTitle:"A scent. A story.",storyText:"في ESAM PERFUME نؤمن أن العطر أكثر من مجرد رائحة؛ إنه توقيعك الخفي، وذكرى تبقى حتى بعد الرحيل. نختار عطورنا بعناية لنقدّم لك تجربة تجمع بين الذوق والجودة والتفاصيل.",storyButton:"تعرّف على مجموعتنا",contactTitle:"Stay in the world of scent",contactText:"تابع جديد ESAM PERFUME والعروض الحصرية",footerBrand:"ESAM PERFUME",footerText:"Luxury fragrances. Unforgettable presence.<br>عطرك… توقيعك الذي لا يُنسى.",whatsapp:"249997467414",gold:"#b99a62",paper:"#f4f0e8",ink:"#11110f"};
+firebase.initializeApp(CONFIG);const auth=firebase.auth(),db=firebase.firestore();let content={...DEFAULT_CONTENT},products=[],pendingImages={};
+const $=id=>document.getElementById(id);
+let toastTimer;
+function notify(message){const el=$("globalToast");if(!el)return;el.textContent=message;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),2600)}
+async function withBusy(button,work,label="جارٍ التنفيذ..."){if(!button||button.dataset.busy==="1")return;const old=button.innerHTML;button.dataset.busy="1";button.disabled=true;button.classList.add("is-loading");button.setAttribute("aria-busy","true");button.textContent=label;try{return await work()}finally{button.innerHTML=old;button.disabled=false;button.classList.remove("is-loading");button.removeAttribute("aria-busy");delete button.dataset.busy}}
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function showPage(page){document.querySelectorAll("main section[id^=page-]").forEach(x=>x.hidden=x.id!=="page-"+page);document.querySelectorAll(".navbtn").forEach(x=>x.classList.toggle("active",x.dataset.page===page));}
+document.querySelectorAll(".navbtn").forEach(b=>b.onclick=()=>showPage(b.dataset.page));
+$("emailLogin").onclick=()=>withBusy($("emailLogin"),async()=>{ $("loginMsg").textContent="";try{const cred=await auth.signInWithEmailAndPassword($("email").value.trim(),$("password").value);if(!cred.user.emailVerified){await cred.user.sendEmailVerification();$("loginMsg").textContent="أرسلنا رسالة توثيق إلى بريدك. افتح الرسالة واضغط رابط التوثيق، ثم ارجع وسجّل الدخول مرة أخرى.";await auth.signOut()}}catch(e){$("loginMsg").textContent="تعذر الدخول: "+e.message}},"جارٍ تسجيل الدخول...");
+$("googleLogin").onclick=()=>withBusy($("googleLogin"),async()=>{try{const p=new firebase.auth.GoogleAuthProvider();p.setCustomParameters({prompt:"select_account"});await auth.signInWithPopup(p)}catch(e){$("loginMsg").textContent="تعذر الدخول باستخدام Google: "+e.message}},"جارٍ الاتصال...");
+$("logout").onclick=()=>withBusy($("logout"),()=>auth.signOut(),"جارٍ تسجيل الخروج...");
+auth.getRedirectResult().catch(()=>{});
+auth.onAuthStateChanged(async user=>{
+ if(!user||!user.emailVerified||!ADMIN_EMAILS.includes((user.email||"").toLowerCase())){$("dashboard").hidden=true;$("login").hidden=false;if(user){$("loginMsg").textContent=!user.emailVerified?"يجب توثيق البريد الإلكتروني أولاً. سجّل الدخول لإرسال رسالة التوثيق.":"هذا الحساب غير مصرح له.";await auth.signOut()}return}
+ $("login").hidden=true;$("dashboard").hidden=false;await loadAll();
+});
+async function loadAll(){
+ try{
+  const s=await db.collection("siteContent").doc("luxury").get();
+  if(s.exists){const raw=s.data();content={...DEFAULT_CONTENT,...raw};
+   // ترحيل الصور القديمة من مستند المحتوى إلى مستندات مستقلة حتى لا يحمّل المتجرها كلها عند الفتح
+   for(const key of ["logo","heroImage","cat1Image","cat2Image","cat3Image","storyImage"]){const v=content[key];if(typeof v==="string"&&v.startsWith("data:image/")){await db.collection("siteImages").doc("site_"+key).set({data:v,updatedAt:firebase.firestore.FieldValue.serverTimestamp()});content[key+"Key"]="site_"+key;delete content[key]}}
+   await db.collection("siteContent").doc("luxury").set(Object.fromEntries(["logo","heroImage","cat1Image","cat2Image","cat3Image","storyImage"].map(k=>[k,firebase.firestore.FieldValue.delete()])),{merge:true});
+   if(Object.keys(content).some(k=>k.endsWith("Key")))await db.collection("siteContent").doc("luxury").set(Object.fromEntries(Object.keys(content).filter(k=>k.endsWith("Key")).map(k=>[k,content[k]])),{merge:true});
+  }
+ }catch(e){console.warn("content load",e)}
+ try{const s=await db.collection("products").get();products=s.docs.map(d=>({id:d.id,...d.data()}));
+  for(const p of products){if(typeof p.image==="string"&&p.image.startsWith("data:image/")){const key="product_"+p.id;await db.collection("siteImages").doc(key).set({data:p.image,updatedAt:firebase.firestore.FieldValue.serverTimestamp()});await db.collection("products").doc(p.id).update({imageKey:key,image:firebase.firestore.FieldValue.delete()});p.imageKey=key;delete p.image}}
+ }catch(e){products=[];console.warn("products load",e)}
+ fillDesign();renderProducts();loadAdminProductImages();$("statProducts").textContent=products.length;$("statActive").textContent=products.filter(p=>p.active!==false).length;$("statContent").textContent="جاهزة";
+ try{const s=await db.collection("settings").doc("store").get();const d=s.exists?s.data():{};$("currency").value=d.currency||"ج.س";$("settingsWhatsapp").value=d.whatsapp||content.whatsapp||""}catch(e){}
+}
+function fillDesign(){document.querySelectorAll("[data-content]").forEach(el=>{const k=el.dataset.content;el.value=content[k]??"";if(el.type==="color"&&!content[k])el.value=DEFAULT_CONTENT[k]});for(const k of ["logo","heroImage","cat1Image","cat2Image","cat3Image","storyImage"]){const im=$("prev-"+k);if(!im)continue;if(pendingImages[k]){im.src=pendingImages[k];im.hidden=false}else if(content[k+"Key"]){db.collection("siteImages").doc(content[k+"Key"]).get().then(x=>{if(x.exists&&x.data().data){im.src=x.data().data;im.hidden=false}}).catch(()=>{})}}}
+
+async function compress(file){
+ return new Promise((resolve,reject)=>{const reader=new FileReader();reader.onerror=reject;reader.onload=()=>{const img=new Image();img.onerror=reject;img.onload=()=>{const scale=Math.min(1,900/Math.max(img.width,img.height));const c=document.createElement("canvas");c.width=Math.round(img.width*scale);c.height=Math.round(img.height*scale);c.getContext("2d").drawImage(img,0,0,c.width,c.height);let q=.66,out=c.toDataURL("image/jpeg",q);while(out.length>145000&&q>.32){q-=.08;out=c.toDataURL("image/jpeg",q)}if(out.length>170000){reject(new Error("حجم الصورة كبير. استخدم صورة أصغر."));return}resolve(out)};img.src=reader.result};reader.readAsDataURL(file)});
+}
+document.querySelectorAll("[data-upload]").forEach(input=>input.addEventListener("change",async()=>{const f=input.files?.[0];if(!f)return;try{notify("جارٍ تجهيز الصورة...");const val=await compress(f),key=input.dataset.upload;pendingImages[key]=val;const im=$("prev-"+key);if(im){im.src=val;im.hidden=false}notify("تم اختيار الصورة ✓ اضغط حفظ التغييرات لنشرها") }catch(e){notify("تعذر تجهيز الصورة");alert(e.message)}}));
+
+document.querySelectorAll("[data-design-tab]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-design-tab]").forEach(x=>x.classList.toggle("active",x===b));document.querySelectorAll(".design-tab").forEach(x=>x.hidden=x.id!=="design-"+b.dataset.designTab)});
+async function saveDesign(){
+ const status=$("designStatus");status.textContent="جارٍ الحفظ...";notify("جارٍ حفظ التعديلات...");
+ document.querySelectorAll("[data-content]").forEach(el=>content[el.dataset.content]=el.value.trim());
+ try{
+  for(const [key,data] of Object.entries(pendingImages)){const docKey="site_"+key;await db.collection("siteImages").doc(docKey).set({data,updatedAt:firebase.firestore.FieldValue.serverTimestamp()});content[key+"Key"]=docKey;}
+  const clean={...content};for(const k of ["logo","heroImage","cat1Image","cat2Image","cat3Image","storyImage"])delete clean[k];
+  await db.collection("siteContent").doc("luxury").set({...clean,updatedAt:firebase.firestore.FieldValue.serverTimestamp(),updatedBy:auth.currentUser.email},{merge:true});
+  pendingImages={};status.textContent="تم حفظ التغييرات بنجاح ✓";$("statContent").textContent="محفوظة";notify("تم حفظ التعديلات بنجاح ✓");
+ }catch(e){status.textContent="فشل الحفظ: "+e.message;notify("فشل الحفظ: "+e.message)}
+}
+$("saveDesign").onclick=()=>withBusy($("saveDesign"),saveDesign,"جارٍ الحفظ...");$("saveDesignBottom").onclick=()=>withBusy($("saveDesignBottom"),saveDesign,"جارٍ الحفظ...");
+function renderProducts(){
+ const q=($("productSearch").value||"").toLowerCase();const list=products.filter(p=>(p.name||"").toLowerCase().includes(q));
+ $("productList").innerHTML=list.length?list.sort((a,b)=>(a.sort||0)-(b.sort||0)).map(p=>`<div class="productrow"><img src="${esc((p.image||p.thumb||"" ).startsWith("data:image/")?"":(p.image||p.thumb||""))}" data-image-key="${esc(p.imageKey||"")}" alt=""><div><b>${esc(p.name||"بدون اسم")}</b><small>${Number(p.price||0).toLocaleString("en-US")} ج.س · ${esc(p.category||"غير مصنف")} · ${p.active===false?"مخفي":"ظاهر"}</small></div><div class="actions"><button class="btn light" onclick="editProduct('${esc(p.id)}')">تعديل</button><button class="btn ${p.active===false?"gold":"red"}" onclick="toggleProduct('${esc(p.id)}')">${p.active===false?"إظهار":"إخفاء"}</button></div></div>`).join(""):'<p class="muted">لا توجد منتجات.</p>';
+}
+async function loadAdminProductImages(){for(const im of document.querySelectorAll("#productList img[data-image-key]")){const key=im.dataset.imageKey;if(!key)continue;try{const s=await db.collection("siteImages").doc(key).get();if(s.exists&&s.data().data)im.src=s.data().data}catch(e){}}}
+$("productSearch").oninput=renderProducts;
+function openProductEditor(p){$("productEditor").hidden=false;$("productFormTitle").textContent=p?"تعديل العطر":"إضافة عطر جديد";$("pId").value=p?.id||"";$("pName").value=p?.name||"";$("pPrice").value=p?.price??"";$("pCategory").value=p?.category||"رجالي";$("pSort").value=p?.sort??0;$("pDescription").value=p?.description||"";$("pImage").value=p?.image||p?.thumb||"";pendingImages.productImage=null;$("pActive").checked=p?.active!==false;$("pStock").checked=p?.inStock!==false;$("pPreview").hidden=!(p?.image||p?.thumb);if(p?.image||p?.thumb)$("pPreview").src=p.image||p.thumb;else if(p?.imageKey){db.collection("siteImages").doc(p.imageKey).get().then(x=>{if(x.exists&&x.data().data){$("pPreview").src=x.data().data;$("pPreview").hidden=false}}).catch(()=>{})};$("productMsg").textContent="";$("productEditor").scrollIntoView({behavior:"smooth"})}
+$("newProduct").onclick=()=>openProductEditor(null);$("cancelProduct").onclick=()=>$("productEditor").hidden=true;
+window.editProduct=id=>openProductEditor(products.find(p=>p.id===id));
+window.toggleProduct=async id=>{const p=products.find(x=>x.id===id);if(!p)return;try{notify("جارٍ تحديث حالة العطر...");await db.collection("products").doc(id).update({active:p.active===false,updatedAt:firebase.firestore.FieldValue.serverTimestamp()});await loadAll();notify("تم تحديث العطر ✓")}catch(e){alert("تعذر تحديث المنتج: "+e.message)}};
+$("pFile").onchange=async()=>{const f=$("pFile").files?.[0];if(!f)return;try{notify("جارٍ ضغط صورة العطر...");pendingImages.productImage=await compress(f);$("pImage").value="";$("pPreview").src=pendingImages.productImage;$("pPreview").hidden=false;notify("تم اختيار الصورة ✓")}catch(e){notify("تعذر تجهيز الصورة");alert(e.message)}};
+$("pImage").oninput=()=>{const v=$("pImage").value;$("pPreview").src=v;$("pPreview").hidden=!v};
+$("saveProduct").onclick=()=>withBusy($("saveProduct"),async()=>{
+ const name=$("pName").value.trim(),price=Number($("pPrice").value);if(!name||!Number.isFinite(price)||price<0){$("productMsg").textContent="اكتب اسم العطر وسعراً صحيحاً.";return}
+ const id=$("pId").value||("lux-"+Date.now());const imageKey="product_"+id;const data={name,price,category:$("pCategory").value,sort:Number($("pSort").value)||0,description:$("pDescription").value.trim(),active:$("pActive").checked,inStock:$("pStock").checked,updatedAt:firebase.firestore.FieldValue.serverTimestamp()};if($("pImage").value.trim())data.image=$("pImage").value.trim()
+ try{if(pendingImages.productImage){await db.collection("siteImages").doc(imageKey).set({data:pendingImages.productImage,updatedAt:firebase.firestore.FieldValue.serverTimestamp()});data.imageKey=imageKey;data.image=firebase.firestore.FieldValue.delete()}await db.collection("products").doc(id).set(data,{merge:true});pendingImages.productImage=null;$("productEditor").hidden=true;await loadAll();notify("تم حفظ العطر بنجاح ✓")}catch(e){$("productMsg").textContent="فشل الحفظ: "+e.message+" — راجع قواعد Firestore."}
+},"جارٍ حفظ العطر...");
+$("saveSettings").onclick=()=>withBusy($("saveSettings"),async()=>{try{await db.collection("settings").doc("store").set({currency:$("currency").value.trim()||"ج.س",whatsapp:$("settingsWhatsapp").value.trim()},{merge:true});$("settingsMsg").textContent="تم حفظ الإعدادات.";notify("تم حفظ الإعدادات ✓")}catch(e){$("settingsMsg").textContent="فشل الحفظ: "+e.message}},"جارٍ الحفظ...");
+</script>
+</body></html>

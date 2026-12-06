@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10100e">
+<title>ESAM PERFUME | عطور استثنائية</title>
+<meta name="description" content="اكتشف عالم ESAM PERFUME — عطور مختارة بعناية ولمسة من الفخامة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#11110f;--paper:#f4f0e8;--cream:#e9e1d2;--gold:#b99a62;--muted:#77736b;--line:rgba(255,255,255,.15);--serif:"Playfair Display",Georgia,serif;--sans:"Cairo",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans)}button,input{font:inherit}button{touch-action:manipulation}button:active,.goldbtn:active{transform:scale(.985)}a{color:inherit;text-decoration:none}.topline{background:#0c0c0b;color:#d5c4a1;text-align:center;padding:8px 14px;font-size:11px;letter-spacing:.12em}
+header{height:82px;background:rgba(17,17,15,.97);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,6vw,90px);position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(185,154,98,.25)}
+.brand{display:flex;align-items:center;gap:12px}.brand img{width:43px;height:43px;object-fit:cover;border-radius:50%}.brandname{font:600 21px var(--serif);letter-spacing:.12em;direction:ltr}.brandname small{display:block;text-align:center;font:9px var(--sans);letter-spacing:.38em;color:var(--gold);margin-top:2px}
+nav{display:flex;gap:30px;font-size:13px;color:#e8e4dc}nav a{transition:.2s}nav a:hover{color:var(--gold)}.head-actions{display:flex;align-items:center;gap:17px}.iconbtn{border:0;background:none;color:white;cursor:pointer;font-size:20px;position:relative}.count{position:absolute;top:-6px;right:-9px;background:var(--gold);color:#111;border-radius:50%;font:10px var(--sans);width:17px;height:17px;display:grid;place-items:center}
+.hero{min-height:620px;background:linear-gradient(90deg,rgba(9,9,8,.91),rgba(9,9,8,.57) 53%,rgba(9,9,8,.15)),url('https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=2200&q=90') center/cover;display:flex;align-items:center;color:white;padding:80px clamp(24px,10vw,150px);position:relative}.hero:after{content:"";position:absolute;inset:18px;border:1px solid rgba(185,154,98,.38);pointer-events:none}.hero-copy{max-width:590px;position:relative;z-index:1}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:.28em;font-weight:700}.hero h1{font:500 clamp(46px,7vw,88px)/1.08 var(--serif);direction:ltr;text-align:right;margin:23px 0}.hero h1 span{display:block;color:#d5c19b;font-style:italic}.hero p{color:#e2ddd3;max-width:420px;line-height:2;font-size:15px}.goldbtn{display:inline-flex;align-items:center;justify-content:center;background:var(--gold);color:#171511;border:1px solid var(--gold);padding:13px 30px;margin-top:25px;font-weight:700;font-size:13px;transition:.25s;cursor:pointer}.goldbtn:hover{background:transparent;color:var(--gold)}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);background:#e8e0d2;padding:25px clamp(20px,10vw,150px);gap:20px;text-align:center}.trust div{font-size:12px;color:#625b50}.trust strong{display:block;color:#191814;font-size:14px;margin-bottom:3px}
+.section{padding:95px clamp(20px,8vw,120px)}.section-head{text-align:center;margin-bottom:45px}.section-head .eyebrow{color:#9b7c47}.section-head h2{font:500 clamp(34px,4vw,48px) var(--serif);margin:10px 0 8px;direction:ltr}.section-head p{color:var(--muted);font-size:13px}
+.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.cat{height:340px;position:relative;overflow:hidden;background:#25231f;color:white;display:flex;align-items:end;padding:28px;background-size:cover;background-position:center}#cat1{background-image:url("https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=900&q=85")}#cat2{background-image:url("https://images.unsplash.com/photo-1547887538-e3a2f32cb1cc?auto=format&fit=crop&w=900&q=85")}#cat3{background-image:url("https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=900&q=85")}.cat:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.72),transparent 70%);transition:.4s}.cat:hover{background-size:110%}.cat div{position:relative}.cat span{font:12px var(--serif);letter-spacing:.15em;color:#d9c49c}.cat h3{font:30px var(--serif);margin:6px 0;direction:ltr}.cat a{font-size:12px;border-bottom:1px solid var(--gold);padding-bottom:5px}
+.products-section{background:#eeeadf}.tools{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px;gap:15px}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{border:1px solid #c9c0b1;background:transparent;padding:8px 17px;font-size:12px;cursor:pointer}.filter.active,.filter:hover{background:#171713;color:white;border-color:#171713}.search{border:1px solid #c9c0b1;background:transparent;padding:9px 13px;width:220px;max-width:45%;font-size:12px;outline:none}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.product{background:#f8f5ee;position:relative;cursor:pointer;transition:transform .25s}.product:hover{transform:translateY(-5px)}.product-photo{height:275px;background:linear-gradient(145deg,#e1d9c9,#c8bda9);display:grid;place-items:center;overflow:hidden;position:relative}.product-photo img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.product:hover .product-photo img{transform:scale(1.05)}.bottle{width:105px;height:165px;border:1px solid rgba(255,255,255,.65);border-radius:15px 15px 22px 22px;background:linear-gradient(110deg,#342b22,#94764c 45%,#201c18);box-shadow:18px 22px 35px #0003;display:grid;place-items:center;color:#e8d6b1;font:12px var(--serif);direction:ltr;text-align:center;padding:10px}.bottle:before{content:"";position:absolute;width:34px;height:23px;background:#25221d;transform:translateY(-94px);border-radius:3px 3px 0 0}.product-info{padding:17px 15px 20px;text-align:center}.product-info small{color:#9b7c47;font-size:10px;letter-spacing:.15em}.product-info h3{font-size:15px;margin:5px 0;font-weight:700}.product-info p{color:#777;font-size:12px;margin:0}.price{font-size:14px;font-weight:700;margin-top:11px}.quick{position:absolute;bottom:12px;left:12px;right:12px;background:#151511;color:white;border:0;padding:10px;font-size:12px;opacity:0;transform:translateY(8px);transition:.2s;cursor:pointer}.product:hover .quick{opacity:1;transform:none}.empty{grid-column:1/-1;text-align:center;color:#777;padding:45px}
+.story{display:grid;grid-template-columns:1fr 1fr;min-height:480px;background:#171713;color:white}.story-img{background:url("https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=1200&q=85") center/cover;min-height:400px}.story-copy{padding:70px clamp(25px,7vw,100px);align-self:center}.story-copy h2{font:500 42px var(--serif);direction:ltr;margin:12px 0}.story-copy p{color:#c6c1b7;line-height:2;font-size:14px}.story-copy .eyebrow{color:var(--gold)}
+.newsletter{background:#dcd1bd;text-align:center;padding:70px 20px}.newsletter h2{font:500 36px var(--serif);direction:ltr;margin:0 0 10px}.newsletter p{font-size:13px;color:#6c6459}.newsletter a{display:inline-block;border-bottom:1px solid #8f7041;padding:10px 3px;margin-top:12px;font-weight:700;font-size:13px}
+footer{background:#0e0e0c;color:#eee;padding:55px clamp(20px,8vw,120px) 25px}.footgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:35px}.footbrand{font:22px var(--serif);letter-spacing:.12em;direction:ltr}.footgrid p,.footgrid a{color:#aaa;font-size:12px;line-height:2}.footgrid h4{color:var(--gold);font-size:13px}.copyright{border-top:1px solid #333;margin-top:40px;padding-top:18px;color:#777;text-align:center;font-size:10px}
+.cart-panel{position:fixed;inset:0 0 0 auto;width:min(420px,100%);background:#f7f3eb;z-index:50;transform:translateX(105%);transition:.3s;padding:25px;box-shadow:-15px 0 50px #0002;overflow:auto}.cart-panel.open{transform:none}.shade{position:fixed;inset:0;background:#0008;z-index:49;display:none}.shade.open{display:block}.cart-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ddd;padding-bottom:15px}.cart-head h3{font:25px var(--serif);direction:ltr}.close{border:0;background:none;font-size:25px;cursor:pointer}.cart-items{padding:15px 0}.cart-row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #ddd;padding:13px 0;font-size:13px}.cart-row button{border:0;background:none;color:#a33;cursor:pointer}.cart-total{display:flex;justify-content:space-between;font-weight:800;padding:18px 0;border-top:1px solid #ccc}.checkout{display:block;width:100%;background:#171713;color:white;border:0;padding:14px;cursor:pointer;font-weight:700}.notice{font-size:11px;color:#777;line-height:1.8;margin-top:12px}
+.toast{position:fixed;bottom:25px;left:50%;transform:translate(-50%,20px);opacity:0;background:#171713;color:#fff;padding:12px 20px;font-size:12px;z-index:80;transition:.25s}.toast.show{opacity:1;transform:translate(-50%,0)}
+button,.goldbtn,.filter{transition:background-color .18s ease,color .18s ease,transform .18s ease,opacity .18s ease}
+.product-photo img{content-visibility:auto}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+@media(max-width:900px){nav{gap:15px}.grid{grid-template-columns:repeat(2,1fr)}.product-photo{height:245px}.hero{min-height:550px}.categories{gap:10px}.cat{height:280px;padding:18px}.cat h3{font-size:24px}}
+@media(max-width:620px){header{height:68px;padding:0 16px}.brand img{width:36px;height:36px}.brandname{font-size:17px}nav{display:none}.hero{min-height:590px;padding:65px 28px;background-position:58% center}.hero:after{inset:10px}.hero h1{font-size:54px}.hero p{font-size:13px}.trust{padding:18px 10px;gap:8px}.trust strong{font-size:11px}.trust div{font-size:10px}.section{padding:65px 17px}.categories{grid-template-columns:1fr 1fr}.cat{height:235px}.cat:last-child{grid-column:1/-1;height:190px}.tools{align-items:stretch;flex-direction:column}.search{max-width:none;width:100%}.grid{gap:10px}.product-photo{height:210px}.product-info{padding:13px 7px 16px}.product-info h3{font-size:13px}.quick{opacity:1;transform:none;bottom:8px;left:8px;right:8px;padding:8px}.story{grid-template-columns:1fr}.story-img{min-height:280px}.story-copy{padding:45px 27px}.footgrid{grid-template-columns:1fr 1fr}.footgrid>div:first-child{grid-column:1/-1}.newsletter h2{font-size:30px}}
+</style>
+</head>
+<body>
+<div class="topline" id="topline">تجربة فاخرة تبدأ من أول نفحة &nbsp; ✦ &nbsp; ESAM PERFUME</div>
+<header>
+ <a class="brand" href="#"><img id="siteLogo" src="logo.png" alt="ESAM PERFUME"><span class="brandname">ESAM PERFUME<small>THE ART OF SCENT</small></span></a>
+ <nav><a href="#home">الرئيسية</a><a href="#collections">المجموعات</a><a href="#shop">العطور</a><a href="#story">قصتنا</a><a href="#contact">تواصل معنا</a></nav>
+ <div class="head-actions"><button class="iconbtn" aria-label="السلة" onclick="toggleCart()">♧<span class="count" id="cartCount">0</span></button></div>
+</header>
+<main id="home">
+<section class="hero">
+ <div class="hero-copy"><div class="eyebrow" id="heroEyebrow">SCENT IS YOUR SIGNATURE</div><h1 id="heroTitle">Beyond the <span>ordinary.</span></h1><p id="heroText">لأن حضورك يستحق أن يُترك في الذاكرة. اكتشف تشكيلة ESAM PERFUME المختارة بعناية لترافق لحظاتك الاستثنائية.</p><a class="goldbtn" id="heroButton" href="#shop">اكتشف العطور&nbsp; ↙</a></div>
+</section>
+<div class="trust"><div><strong>اختيارات بعناية</strong>تجربة عطرية مميزة</div><div><strong>تغليف أنيق</strong>تفاصيل تليق بك</div><div><strong>خدمة مباشرة</strong>نحن قريبون منك</div></div>
+<section class="section" id="collections">
+ <div class="section-head"><div class="eyebrow" id="collectionsEyebrow">EXPLORE THE COLLECTION</div><h2 id="collectionsTitle">Find your signature</h2><p id="collectionsText">مجموعة صُممت لتعبّر عن شخصيتك</p></div>
+ <div class="categories">
+  <a class="cat" id="cat1" href="#shop"><div><span id="cat1Kicker">01 / COLLECTION</span><h3 id="cat1Title">For Him</h3><span id="cat1Text">اكتشف العطور الرجالية ↙</span></div></a>
+  <a class="cat" id="cat2" href="#shop"><div><span id="cat2Kicker">02 / COLLECTION</span><h3 id="cat2Title">For Her</h3><span id="cat2Text">اكتشف العطور النسائية ↙</span></div></a>
+  <a class="cat" id="cat3" href="#shop"><div><span id="cat3Kicker">03 / COLLECTION</span><h3 id="cat3Title">Unisex</h3><span id="cat3Text">عطور للجميع ↙</span></div></a>
+ </div>
+</section>
+<section class="section products-section" id="shop">
+ <div class="section-head"><div class="eyebrow" id="shopEyebrow">THE FRAGRANCE EDIT</div><h2 id="shopTitle">Our fragrances</h2><p id="shopText">اختَر عطرك القادم من تشكيلتنا</p></div>
+ <div class="tools"><div class="filters"><button class="filter active" data-filter="الكل">الكل</button><button class="filter" data-filter="رجالي">رجالي</button><button class="filter" data-filter="نسائي">نسائي</button><button class="filter" data-filter="يونيسكس">يونيسكس</button></div><input class="search" id="search" placeholder="ابحث عن عطرك..."></div>
+ <div class="grid" id="products"><div class="empty">جارٍ تحميل العطور...</div></div>
+</section>
+<section class="story" id="story"><div class="story-img" id="storyImage"></div><div class="story-copy"><div class="eyebrow" id="storyEyebrow">OUR PHILOSOPHY</div><h2 id="storyTitle">A scent. A story.</h2><p id="storyText">في ESAM PERFUME نؤمن أن العطر أكثر من مجرد رائحة؛ إنه توقيعك الخفي، وذكرى تبقى حتى بعد الرحيل. نختار عطورنا بعناية لنقدّم لك تجربة تجمع بين الذوق والجودة والتفاصيل.</p><a class="goldbtn" id="storyButton" href="#shop">تعرّف على مجموعتنا</a></div></section>
+<section class="newsletter" id="contact"><h2 id="contactTitle">Stay in the world of scent</h2><p id="contactText">تابع جديد ESAM PERFUME والعروض الحصرية</p><a id="waLink" href="https://wa.me/249997467414" target="_blank" rel="noopener">تواصل معنا عبر واتساب ↙</a></section>
+</main>
+<footer><div class="footgrid"><div><div class="footbrand" id="footerBrand">ESAM PERFUME</div><p id="footerText">Luxury fragrances. Unforgettable presence.<br>عطرك… توقيعك الذي لا يُنسى.</p></div><div><h4>استكشف</h4><p><a href="#collections">المجموعات</a><br><a href="#shop">جميع العطور</a><br><a href="#story">قصتنا</a></p></div><div><h4>خدمة العملاء</h4><p><a id="footerWa" href="https://wa.me/249997467414">تواصل معنا</a><br><a href="#home">العودة للأعلى ↑</a></p></div></div><div class="copyright">© <span id="year"></span> ESAM PERFUME. ALL RIGHTS RESERVED.</div></footer>
+<div class="shade" id="shade" onclick="toggleCart()"></div><aside class="cart-panel" id="cart"><div class="cart-head"><h3>Your bag</h3><button class="close" onclick="toggleCart()">×</button></div><div class="cart-items" id="cartItems"></div><div class="cart-total"><span>الإجمالي</span><span id="total">0 ج.س</span></div><button class="checkout" onclick="checkout()">إتمام الطلب عبر واتساب</button><p class="notice">هذه نسخة تجريبية. لا يتم حفظ الطلبات أو إجراء أي عملية دفع. سيتم تجهيز رسالة واتساب بمحتويات السلة.</p></aside>
+<div class="toast" id="toast"></div>
+<script>
+const firebaseConfig={apiKey:"AIzaSyDH1gBJqP23xsYCsp4BBdQ_gpmtveuMuns",authDomain:"esam-perfume-new.firebaseapp.com",projectId:"esam-perfume-new",storageBucket:"esam-perfume-new.firebasestorage.app",messagingSenderId:"1085815018533",appId:"1:1085815018533:web:09b300c2c1208107065bcc"};
+let db=null, products=[], cart=[], filter="الكل", currency="ج.س", whatsapp="249997467414", imageCache=new Map();
+const demo=[
+ {id:"demo-wild-colt",name:"Wild Colt",category:"رجالي",price:0,description:"عطر جريء بحضور لا يُنسى",image:""},
+ {id:"demo-9pm",name:"9PM",category:"رجالي",price:0,description:"لمسة دافئة وساحرة للمساء",image:""},
+ {id:"demo-signature",name:"Your Signature",category:"يونيسكس",price:0,description:"اكتشف عطرك الخاص",image:""}
+];
+const $=id=>document.getElementById(id);
+function safe(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function money(n){return Number(n||0).toLocaleString("en-US")+" "+currency}
+function toast(s){$("toast").textContent=s;$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),2200)}
+function render(){
+ const q=$("search").value.trim().toLowerCase();
+ const list=products.filter(p=>(filter==="الكل"||p.category===filter)&&(!q||String(p.name||"").toLowerCase().includes(q)));
+ $("products").innerHTML=list.length?list.map(p=>`<article class="product"><div class="product-photo">${p.image||p.thumb||p.imageKey?`<img src="${safe((p.image||p.thumb||"").startsWith("data:image/")?"":(p.image||p.thumb||""))}" data-image-key="${safe(p.imageKey||"")}" alt="${safe(p.name)}" loading="lazy" decoding="async">`:`<div class="bottle">ESAM<br>PERFUME</div>`}<button class="quick" onclick="addToCart('${safe(p.id)}')">أضف إلى السلة +</button></div><div class="product-info"><small>${safe(p.category||"ESAM SELECTION")}</small><h3>${safe(p.name)}</h3><p>${safe(p.description||"اختيار مميز من ESAM PERFUME")}</p><div class="price">${money(p.price)}</div></div></article>`).join(""):'<div class="empty">لا توجد عطور مطابقة لبحثك حالياً.</div>';
+ document.querySelectorAll(".filter").forEach(b=>b.classList.toggle("active",b.dataset.filter===filter));
+ const imgs=[...$("products").querySelectorAll("img[data-image-key]")];if("IntersectionObserver" in window){const io=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){loadImage(e.target);io.unobserve(e.target)}})},{rootMargin:"180px"});imgs.forEach(im=>io.observe(im))}else imgs.forEach(loadImage);
+}
+
+async function loadImage(img){const key=img.dataset.imageKey;if(!key)return;if(imageCache.has(key)){img.src=imageCache.get(key);return}try{const snap=await db.collection("siteImages").doc(key).get();if(snap.exists&&snap.data().data){const data=snap.data().data;imageCache.set(key,data);img.src=data}else if(!img.src)img.closest(".product-photo").innerHTML='<div class="bottle">ESAM<br>PERFUME</div>'}catch(e){console.warn("image unavailable",key,e.message)}}
+
+function addToCart(id){const p=products.find(x=>x.id===id);if(!p){toast("تعذر العثور على العطر، حدّث الصفحة");return;}const item=cart.find(x=>x.id===id);item?item.qty++:cart.push({...p,qty:1});renderCart();toast("تمت إضافة العطر إلى السلة");}
+function removeItem(id){cart=cart.filter(x=>x.id!==id);renderCart()}
+function renderCart(){
+ $("cartCount").textContent=cart.reduce((s,x)=>s+x.qty,0);
+ $("cartItems").innerHTML=cart.length?cart.map(x=>`<div class="cart-row"><div><b>${safe(x.name)}</b><br><small>${x.qty} × ${money(x.price)}</small></div><div><b>${money(x.price*x.qty)}</b><br><button onclick="removeItem('${safe(x.id)}')">حذف</button></div></div>`).join(""):'<div class="empty">سلتك فارغة حالياً</div>';
+ $("total").textContent=money(cart.reduce((s,x)=>s+x.price*x.qty,0));
+}
+function toggleCart(){$("cart").classList.toggle("open");$("shade").classList.toggle("open");toast($("cart").classList.contains("open")?"تم فتح سلة التسوق":"تم إغلاق السلة")}
+function checkout(){
+ if(!cart.length){toast("أضف عطراً إلى السلة أولاً");return}
+ toast("جارٍ تجهيز طلبك عبر واتساب...");
+ const lines=cart.map(x=>`• ${x.name} × ${x.qty} — ${money(x.price*x.qty)}`).join("%0A");
+ const total=money(cart.reduce((s,x)=>s+x.price*x.qty,0));
+ const msg=`مرحباً ESAM PERFUME، أرغب في طلب:%0A${lines}%0Aالإجمالي: ${total}%0Aالاسم:%0Aالعنوان:`;
+ window.open(`https://wa.me/${whatsapp}?text=${msg}`,"_blank","noopener");
+}
+document.querySelectorAll(".filter").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.filter;render()}));
+$("search").addEventListener("input",render);
+$("year").textContent=new Date().getFullYear();
+function applySiteContent(c){
+ if(!c)return;
+ const set=(id,v)=>{if(v!==undefined&&v!==null&&$(id))$(id).textContent=v};
+ const html=(id,v)=>{if(v!==undefined&&v!==null&&$(id))$(id).innerHTML=v};
+ const bg=(id,v)=>{if(v&&$(id))$(id).style.backgroundImage=`url("${String(v).replace(/["\\\\]/g,"")} ")`.replace(' ")','")')};
+ set("topline",c.topline);set("heroEyebrow",c.heroEyebrow);html("heroTitle",c.heroTitle);set("heroText",c.heroText);set("heroButton",c.heroButton);
+ set("collectionsEyebrow",c.collectionsEyebrow);set("collectionsTitle",c.collectionsTitle);set("collectionsText",c.collectionsText);
+ set("shopEyebrow",c.shopEyebrow);set("shopTitle",c.shopTitle);set("shopText",c.shopText);
+ set("storyEyebrow",c.storyEyebrow);set("storyTitle",c.storyTitle);set("storyText",c.storyText);set("storyButton",c.storyButton);
+ set("contactTitle",c.contactTitle);set("contactText",c.contactText);set("footerBrand",c.footerBrand);html("footerText",c.footerText);
+ if(c.logo)$("siteLogo").src=c.logo;
+ if(c.heroImage)$("home").querySelector(".hero").style.backgroundImage=`linear-gradient(90deg,rgba(9,9,8,.91),rgba(9,9,8,.57) 53%,rgba(9,9,8,.15)),url("${c.heroImage}")`;
+ [1,2,3].forEach(n=>{const cat=$("cat"+n);if(!cat)return;set("cat"+n+"Kicker",c["cat"+n+"Kicker"]);set("cat"+n+"Title",c["cat"+n+"Title"]);set("cat"+n+"Text",c["cat"+n+"Text"]);if(c["cat"+n+"Image"])cat.style.backgroundImage=`url("${c["cat"+n+"Image"]}")`});
+ if(c.storyImage)$("storyImage").style.backgroundImage=`url("${c.storyImage}")`;
+ if(c.whatsapp){whatsapp=String(c.whatsapp).replace(/\\D/g,"");$("waLink").href=$("footerWa").href=`https://wa.me/${whatsapp}`}
+ if(c.currency)currency=c.currency;
+ if(c.ink)document.documentElement.style.setProperty("--ink",c.ink);
+ if(c.gold)document.documentElement.style.setProperty("--gold",c.gold);
+ if(c.paper)document.documentElement.style.setProperty("--paper",c.paper);
+}
+
+async function applyRemoteSiteImages(c){const map={logo:"siteLogo",heroImage:"heroImage",cat1Image:"cat1",cat2Image:"cat2",cat3Image:"cat3",storyImage:"storyImage"};await Promise.all(Object.entries(map).map(async([key,target])=>{const ref=c[key+"Key"];if(!ref)return;try{const snap=await db.collection("siteImages").doc(ref).get();if(!snap.exists)return;const url=snap.data().data;if(!url)return;if(key==="logo")$(target).src=url;else if(key==="heroImage")$("home").querySelector(".hero").style.backgroundImage=`linear-gradient(90deg,rgba(9,9,8,.91),rgba(9,9,8,.57) 53%,rgba(9,9,8,.15)),url("${url}")`;else if(key.startsWith("cat"))$(target).style.backgroundImage=`url("${url}")`;else $(target).style.backgroundImage=`url("${url}")`}catch(e){console.warn("site image",key,e.message)}}))}
+
+async function init(){
+ try{
+  const cached=JSON.parse(localStorage.getItem("esam_demo_products")||"null");
+  if(cached?.length)products=cached;
+  if(!window.firebase){throw new Error("Firebase SDK unavailable")}
+  firebase.initializeApp(firebaseConfig);db=firebase.firestore();
+  try{const s=await db.collection("settings").doc("store").get();if(s.exists){const d=s.data();if(d.currency)currency=d.currency;if(d.whatsapp)whatsapp=String(d.whatsapp)} }catch(e){}
+  try{const c=await db.collection("siteContent").doc("luxury").get();if(c.exists){applySiteContent(c.data());await applyRemoteSiteImages(c.data())}}catch(e){console.info("Site content not loaded",e.message)}
+  const snap=await db.collection("products").get();
+  const live=snap.docs.map(d=>({id:d.id,...d.data()})).filter(p=>p.active!==false);
+  if(live.length){products=live.map(p=>({...p,image:(p.image||"").startsWith("data:image/")?"":p.image}));try{localStorage.setItem("esam_demo_products",JSON.stringify(products))}catch(e){}}
+ }catch(e){console.info("Demo fallback active:",e.message)}
+ if(!products.length)products=demo;
+ $("waLink").href=$("footerWa").href=`https://wa.me/${whatsapp}`;
+ render();renderCart();
+}
+</script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+<script>init();</script>
+</body></html>
